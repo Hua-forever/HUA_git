@@ -1,0 +1,3 @@
+- insert:
+    - id: pc-control
+      name: '@local/dsh-pc-control'

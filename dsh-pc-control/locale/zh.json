@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "电脑键鼠操控",
+    "description": "让模型用真实的键盘和鼠标输入操作 Windows 桌面，并通过截图观察每一次操作的结果。移动鼠标或连按两次 Alt 可以随时把控制权拿回去。",
+    "detail": "docs/DETAIL.md"
+  }
+}
